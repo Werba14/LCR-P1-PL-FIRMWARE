@@ -1,6 +1,14 @@
-# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UA / IT / PT / CZ / TR / RU) + DIY LAB Boot Animation
+# FNIRSI LCR-P1 — Unofficial Multi-Language Firmware (v1.2.0: PL / DE / FR / ES / UA / IT / PT / CZ / TR / RU)
 
-Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) z **natywnymi znakami diakrytycznymi i pełną ukraińską cyrylicą** w rozszerzonej czcionce `6×12 px`.
+> [!WARNING]
+> **UNOFFICIAL COMMUNITY FIRMWARE / NIEOFICJALNY FIRMWARE SPOŁECZNOŚCIOWY**
+>
+> - **EN:** This is an **unofficial, non-commercial** community localization project **based on the original FNIRSI LCR-P1 v1.2.0 firmware** (`APP_LCR-P1-EN_V1.2.0_261111.bin`, © FNIRSI). All core measurement algorithms remain untouched. **Flashing this firmware is done entirely at your own risk.** Neither the author nor FNIRSI assumes responsibility for any damage caused by improper flashing. Shared on GitHub with permission from FNIRSI Support.
+> - **PL:** To jest **nieoficjalny, niekomercyjny** projekt społecznościowy **bazujący na oryginalnym firmware FNIRSI LCR-P1 v1.2.0** (`APP_LCR-P1-EN_V1.2.0_261111.bin`, © FNIRSI). Algorytmy pomiarowe nie zostały zmodyfikowane. **Wgrywanie firmware odbywa się wyłącznie na własne ryzyko użytkownika.** Udostępnione na GitHubie za zgodą wsparcia technicznego FNIRSI.
+
+Nieoficjalny, wielojęzyczny firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) z **natywnymi znakami diakrytycznymi oraz pełną cyrylicą** w rozszerzonej czcionce `6×12 px`, plus opcjonalna polska edycja **DIY LAB** z dwukolorową animacją startową.
+
+*Unofficial multi-language community localization for the **FNIRSI LCR-P1** component tester (based on official `APP_LCR-P1-EN_V1.2.0_261111.bin`), featuring native diacritics & full Cyrillic in an extended `6×12 px` font, plus an optional Polish **DIY LAB** animated boot screen edition. Ready-to-flash `.bin` binaries are available in [Releases](https://github.com/Werba14/LCR-P1-PL-FIRMWARE/releases).*
 
 ## Dostępne warianty firmware (`Firmware File/`)
 
