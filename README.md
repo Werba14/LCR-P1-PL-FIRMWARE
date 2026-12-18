@@ -1,4 +1,4 @@
-# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UA) + DIY LAB Boot Animation
+# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UA / IT / PT / CZ / TR / RU) + DIY LAB Boot Animation
 
 Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) z **natywnymi znakami diakrytycznymi i pełną ukraińską cyrylicą** w rozszerzonej czcionce `6×12 px`.
 
@@ -13,6 +13,11 @@ Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** 
 | `APP_LCR-P1-FR_V1.2.0_261111.bin` | **Francuski** (`é è ê à ç`) | FNIRSI (`-- FR V1.2.0 --`) | 59 324 B | `90726570210baee70931064d24e1e979cfca7fa7a1dcb35236d692f56249f73c` |
 | `APP_LCR-P1-ES_V1.2.0_261111.bin` | **Hiszpański** (`á é í ó ú ñ ¡`) | FNIRSI (`-- ES V1.2.0 --`) | 59 324 B | `f1fbed683c1f2a9ed6d806410da0a285e754b3842c3016c9ea957136327d0323` |
 | `APP_LCR-P1-UA_V1.2.0_261111.bin` | **Ukraiński** (pełna cyrylica) | FNIRSI (`-- UA V1.2.0 --`) | 59 324 B | `90a60b0a4e0835919600c41787d22c9b2d9925f9681caab770ac2b78bfb00afa` |
+| `APP_LCR-P1-IT_V1.2.0_261111.bin` | **Włoski** (`à è é ì ò ù`) | FNIRSI (`-- IT V1.2.0 --`) | 59 324 B | `5f9f69bbbb193de69c361d93466a6e903e98048651862025c7a68127df9a8c40` |
+| `APP_LCR-P1-PT_V1.2.0_261111.bin` | **Portugalski** (`á â ã ç é ê í ó ô õ ú`) | FNIRSI (`-- PT V1.2.0 --`) | 59 324 B | `b76d835828a75acf75e65bb798223d13faef77668be447154e63c005cf5ba322` |
+| `APP_LCR-P1-CZ_V1.2.0_261111.bin` | **Czeski** (`á č ď é ě í ň ó ř š ť ú ů ý ž`) | FNIRSI (`-- CZ V1.2.0 --`) | 59 324 B | `28b477d5d68ec5f190c613c6373875b6a86db109f57ac55706cea49ebdb3929d` |
+| `APP_LCR-P1-TR_V1.2.0_261111.bin` | **Turecki** (`ç ğ ı İ ö ş ü`) | FNIRSI (`-- TR V1.2.0 --`) | 59 324 B | `647d20c1eee1862994cbc9779831f4e94c71d7438e5ec35dd9c09cae54781ddf` |
+| `APP_LCR-P1-RU_V1.2.0_261111.bin` | **Rosyjski** (pełna cyrylica) | FNIRSI (`-- RU V1.2.0 --`) | 59 324 B | `e14523836d2e8e3986d88d59c251d326fde8043fd2c30377f74059e2cb5ae232` |
 
 ![Podgląd ekranu startowego DIY LAB (1:1 z emulatora Thumb-1)](boot_diy_preview.png)
 
