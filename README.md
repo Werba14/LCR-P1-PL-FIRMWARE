@@ -40,7 +40,7 @@ Nieoficjalny, wielojęzyczny firmware dla testera elementów elektronicznych **F
 
 1. Wyłącz miernik, przytrzymaj przycisk **Zener (HV)** i jednocześnie naciśnij **TEST**, aby wejść w tryb aktualizacji (bootloader).
 2. Podłącz urządzenie do komputera kablem USB-C (z transmisją danych).
-3. Uruchom `LCR-P1 Upgrade Procedure/Upgrade Procedure/BootTool.exe`.
+3. Uruchom oficjalne narzędzie **FNIRSI BootTool.exe** (do pobrania ze strony [fnirsi.com](https://www.fnirsi.com) lub z linku w `LCR-P1_Firmware_v1.2.0/LCR-P1 Firmware v1.2.0/README.txt`).
 4. Wybierz port COM oraz wybrany plik `.bin` i kliknij **Update**.
 5. W dowolnym momencie można bezpiecznie wrócić do oryginału, wgrywając `APP_LCR-P1-EN_V1.2.0_261111.bin`.
 
