@@ -7,7 +7,7 @@ Builds:
   - APP_LCR-P1-DE_V1.2.0_261111.bin     (German with native umlauts)
   - APP_LCR-P1-FR_V1.2.0_261111.bin     (French with native accents)
   - APP_LCR-P1-ES_V1.2.0_261111.bin     (Spanish with native accents)
-  - APP_LCR-P1-UK_V1.2.0_261111.bin     (Ukrainian with full Cyrillic)
+  - APP_LCR-P1-UA_V1.2.0_261111.bin     (Ukrainian with full Cyrillic)
 
 Architecture:
   - Relocates the sole used 12x12 glyph (Omega, 0xC5 0xB7, 26 bytes) to 0x0E28C..0x0E2A5,
@@ -432,8 +432,8 @@ LANGUAGES = {
             'r_val_lbl':    'R_valor:',
         },
     },
-    'UK': {
-        'filename': 'APP_LCR-P1-UK_V1.2.0_261111.bin',
+    'UA': {
+        'filename': 'APP_LCR-P1-UA_V1.2.0_261111.bin',
         'power_off_digit_idx': 10, # "Вимкн. за  с" -> digit at index 10
         'strings': {
             'low_power':    'Розряджено',
@@ -849,7 +849,7 @@ def render_language_sheet(built_roms, out_png):
         ('SCR',   0x0BC78), ('Cal1',  0x0B7E8), ('Cal2',  0x0B7F8), ('Cal3', 0x0B80C),
         ('Low',   0x00EFC), ('Off',   0x00F08),
     ]
-    langs = ['PL', 'DE', 'FR', 'ES', 'UK']
+    langs = ['PL', 'DE', 'FR', 'ES', 'UA']
     col_w = 132
     row_h = 13
     W_IMG = len(langs) * col_w + 16

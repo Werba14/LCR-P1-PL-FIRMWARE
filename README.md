@@ -1,4 +1,4 @@
-# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UK) + DIY LAB Boot Animation
+# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UA) + DIY LAB Boot Animation
 
 Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) z **natywnymi znakami diakrytycznymi i pełną ukraińską cyrylicą** w rozszerzonej czcionce `6×12 px`.
 
@@ -12,7 +12,7 @@ Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** 
 | `APP_LCR-P1-DE_V1.2.0_261111.bin` | **Niemiecki** (`ä ö ü ß`) | FNIRSI (`-- DE V1.2.0 --`) | 59 324 B | `37dca8160c8f51644c6a00cb7d425537052f0369f592bffdb8ad1c211807444f` |
 | `APP_LCR-P1-FR_V1.2.0_261111.bin` | **Francuski** (`é è ê à ç`) | FNIRSI (`-- FR V1.2.0 --`) | 59 324 B | `90726570210baee70931064d24e1e979cfca7fa7a1dcb35236d692f56249f73c` |
 | `APP_LCR-P1-ES_V1.2.0_261111.bin` | **Hiszpański** (`á é í ó ú ñ ¡`) | FNIRSI (`-- ES V1.2.0 --`) | 59 324 B | `f1fbed683c1f2a9ed6d806410da0a285e754b3842c3016c9ea957136327d0323` |
-| `APP_LCR-P1-UK_V1.2.0_261111.bin` | **Ukraiński** (pełna cyrylica) | FNIRSI (`-- UK V1.2.0 --`) | 59 324 B | `c603d0fea5b74a261abc5ccb3f0865a42bc1a8920379b827dae86d739100fd85` |
+| `APP_LCR-P1-UA_V1.2.0_261111.bin` | **Ukraiński** (pełna cyrylica) | FNIRSI (`-- UA V1.2.0 --`) | 59 324 B | `90a60b0a4e0835919600c41787d22c9b2d9925f9681caab770ac2b78bfb00afa` |
 
 ![Podgląd ekranu startowego DIY LAB (1:1 z emulatora Thumb-1)](boot_diy_preview.png)
 
