@@ -43,3 +43,51 @@ Wymagany jedynie Python 3 (bez zewnętrznych zależności):
 ```bash
 python scripts/build_all_languages.py
 ```
+
+## Tabela wszystkich tłumaczeń
+
+Poniższa tabela zawiera komplet wszystkich napisów interfejsu używanych w poszczególnych wersjach językowych (standardowe oznaczenia elektroniczne: `Vext:`, `Vf:`, `Vf1:`, `Vf2:`, `Ir:`, `hFE:`, `Ie:`, `Ube:`, `Vt:`, `Cg:`, `Uf:`, `Id:`, `Vg:`, `Idss:`, `Rds:`, `L:`, `vloss:`, `esr:`, `Cap:`, `Bat:`, jednostki oraz wyprowadzenia `B/C/E/G/S/D/A/K/T1/T2` pozostają bez zmian).
+
+| EN (oryginał) | PL | DE | FR | ES | UA | IT | PT | CZ | TR | RU |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `--- V:1.2.0 ---` | `-- PL V1.2.0 --` | `-- DE V1.2.0 --` | `-- FR V1.2.0 --` | `-- ES V1.2.0 --` | `-- UA V1.2.0 --` | `-- IT V1.2.0 --` | `-- PT V1.2.0 --` | `-- CZ V1.2.0 --` | `-- TR V1.2.0 --` | `-- RU V1.2.0 --` |
+| `Low power` | `Słaba bat.` | `Akku leer` | `Bat. faible` | `Bat. baja` | `Розряджено` | `Bat. bassa` | `Bat. fraca` | `Slabá bat.` | `Düşük pil` | `Разряжен` |
+| `s power off in` | `Wyłączy za  s` | `Aus in  s` | `Arrêt dans  s` | `Apagado en  s` | `Вимкн. за  с` | `Spegne in  s` | `Desliga em  s` | `Vypne za  s` | `Kapanıyor  s` | `Выкл. через  с` |
+| `Voltage Regulator` / `Voltage Regulation` | `Dioda` | `Zener-` | `Diode` | `Diodo` | `Діод` | `Diodo` | `Diodo` | `Zenerova` | `Zener` | `Диод` |
+| `Diode` *(Zener)* | `Zenera` | `Diode` | `Zener` | `Zener` | `Зенера` | `Zener` | `Zener` | `dioda` | `Diyot` | `Зенера` |
+| `+/- Reverse` | `Odwrotna` | `Falsch` | `Polarité` | `¡Polaridad` | `Зворотна` | `Polarità` | `Polaridade` | `Opačná` | `Ters` | `Обратная` |
+| `Insertion !` | `polaryz.!` | `gepolt !` | `inversée !` | `invertida!` | `полярн.!` | `invertita!` | `invertida!` | `polarita !` | `bağlantı !` | `полярн.!` |
+| `Field-Effect` *(IGBT)* | `Tranzystor` | `Transistor` | `Transistor` | `Transistor` | `Транзистор` | `Transistor` | `Transistor` | `Tranzistor` | `Transistör` | `Транзистор` |
+| `Tube-P-(IGBT)` | `Kanał P-(IGBT)` | `P-Kanal (IGBT)` | `Canal P-(IGBT)` | `Canal P-(IGBT)` | `Канал P-(IGBT)` | `Canale P-(IGBT)` | `Canal P-(IGBT)` | `Kanál P-(IGBT)` | `P-Kanal (IGBT)` | `Канал P-(IGBT)` |
+| `Tube-N-(IGBT)` | `Kanał N-(IGBT)` | `N-Kanal (IGBT)` | `Canal N-(IGBT)` | `Canal N-(IGBT)` | `Канал N-(IGBT)` | `Canale N-(IGBT)` | `Canal N-(IGBT)` | `Kanál N-(IGBT)` | `N-Kanal (IGBT)` | `Канал N-(IGBT)` |
+| `Test-In-Process` | `Trwa pomiar...` | `Messung läuft` | `Test en cours` | `Midiendo...` | `Тестування...` | `Test in corso` | `Testando...` | `Probíhá měření` | `Test ediliyor` | `Тестирование...` |
+| `Unknown/No Component` | `Brak/Nieznany elem.` | `Kein/Unbek. Bauteil` | `Inconnu/Aucun comp.` | `Sin elem./Desconoc.` | `Немає/Невідомий` | `Nessun comp./Ignoto` | `Sem comp./Desconh.` | `Neznámá/Žádná souč.` | `Bilinmeyen/Parça yok` | `Нет/Неизв. элемент` |
+| `/Or damaged` / `/Damaged` | `/Uszkodzony` | `/Defekt` | `/Endommagé` | `/Dañado` | `/Несправний` | `/Guasto` | `/Danificado` | `/Poškozená` | `/Arızalı` | `/Неисправен` |
+| `Infrared Decoding` | `Dekodowanie IR` | `IR-Dekodierung` | `Décodage IR` | `Decodificación IR` | `Декодування ІЧ` | `Decodifica IR` | `Decodificação IR` | `Dekódování IR` | `IR Kod Çözme` | `Декодирование ИК` |
+| `Address Code` | `Kod adresu` | `Adresscode` | `Code adresse` | `Cód. direcc.` | `Код адреси` | `Cod. indir.` | `Cód. ender.` | `Kód adresy` | `Adres Kodu` | `Код адреса` |
+| `Command Code` | `Kod rozkazu` | `Befehlscode` | `Code cmd.` | `Cód. comando` | `Код команди` | `Cod. comando` | `Cód. comando` | `Kód příkazu` | `Komut Kodu` | `Код команды` |
+| `Transistor(NPN)` | `Tranzystor(NPN)` | `Transistor(NPN)` | `Transistor(NPN)` | `Transistor(NPN)` | `Транзистор(NPN)` | `Transistor(NPN)` | `Transistor(NPN)` | `Tranzistor(NPN)` | `Transistör(NPN)` | `Транзистор(NPN)` |
+| `Transistor(PNP)` | `Tranzystor(PNP)` | `Transistor(PNP)` | `Transistor(PNP)` | `Transistor(PNP)` | `Транзистор(PNP)` | `Transistor(PNP)` | `Transistor(PNP)` | `Tranzistor(PNP)` | `Transistör(PNP)` | `Транзистор(PNP)` |
+| `Field-Effect` *(JFET/MOS)* | `Tranz. polowy` | `Feldeffekt` | `Effet de champ` | `Efecto campo` | `Польовий` | `Effetto campo` | `Efeito de campo` | `Unipolární` | `Alan Etkili` | `Полевой` |
+| `Tube(N-jEFT)` | `Kanał N-(JFET)` | `N-Kanal (JFET)` | `Canal N-(JFET)` | `Canal N-(JFET)` | `Канал N-(JFET)` | `Canale N-(JFET)` | `Canal N-(JFET)` | `Kanál N-(JFET)` | `N-Kanal (JFET)` | `Канал N-(JFET)` |
+| `Tube(P-JEFT)` | `Kanał P-(JFET)` | `P-Kanal (JFET)` | `Canal P-(JFET)` | `Canal P-(JFET)` | `Канал P-(JFET)` | `Canale P-(JFET)` | `Canal P-(JFET)` | `Kanál P-(JFET)` | `P-Kanal (JFET)` | `Канал P-(JFET)` |
+| `Tube(P-E-MOS)` | `Kanał P-(E-MOS)` | `P-Kanal (E-MOS)` | `Canal P-(E-MOS)` | `Canal P-(E-MOS)` | `Канал P-(E-MOS)` | `Can. P-(E-MOS)` | `Canal P-(E-MOS)` | `Kanál P-(E-MOS)` | `P-Kanal (E-MOS)` | `Канал P-(E-MOS)` |
+| `Tube(N-E-MOS)` | `Kanał N-(E-MOS)` | `N-Kanal (E-MOS)` | `Canal N-(E-MOS)` | `Canal N-(E-MOS)` | `Канал N-(E-MOS)` | `Can. N-(E-MOS)` | `Canal N-(E-MOS)` | `Kanál N-(E-MOS)` | `N-Kanal (E-MOS)` | `Канал N-(E-MOS)` |
+| `Battery` | `Bateria` | `Akku` | `Batt.` | `Batería` | `Батарея` | `Batt.` | `Bateria` | `Baterie` | `Pil` | `Батарея` |
+| `Waiting` | `Czekaj` | `Warten` | `Attente` | `Espere` | `Чекайте` | `Attesa` | `Aguarde` | `Čekejte` | `Bekle` | `Ждите` |
+| `Calibration` | `Kalibracja` | `Kalibrier.` | `Calibrage` | `Calibrando` | `Калібрув.` | `Calibraz.` | `Calibrando` | `Kalibrace` | `Kalibrasyon` | `Калибровка` |
+| `Please pull out` | `Proszę wyjąć` | `Bitte entfernen` | `Retirez le` | `Retire el` | `Вийміть` | `Rimuovere il` | `Remova o` | `Vyjměte` | `Lütfen çıkarın` | `Извлеките` |
+| `(the) short connector` | `zworkę testową` | `Prüfbrücke` | `cavalier de test` | `puente de prueba` | `тест. перемичку` | `ponticello test` | `jumper de teste` | `test. propojku` | `kısa devre pini` | `тест. перемычку` |
+| `Please insert the` | `Proszę włożyć` | `Bitte einstecken` | `Insérez le` | `Inserte el` | `Вставте` | `Inserire il` | `Insira o` | `Vložte` | `Lütfen takın` | `Вставьте` |
+| `Calibration page` | `Strona kalibracji` | `Kalibrierung` | `Calibration` | `Calibración` | `Калібрування` | `Calibrazione` | `Calibração` | `Kalibrace` | `Kalibrasyon` | `Калибровка` |
+| `Capacitance` | `Kondensator` | `Kondensator` | `Condensat.` | `Condensador` | `Конденсатор` | `Condensat.` | `Capacitor` | `Kondenzátor` | `Kondansatör` | `Конденсатор` |
+| `Thyristor(bothway)` | `Triak` | `Triac` | `Triac` | `Triac` | `Симістор` | `Triac` | `Triac` | `Triak` | `Triyak` | `Симистор` |
+| `Thyristor(one way)` | `Tyrystor (SCR)` | `Thyristor (SCR)` | `Thyristor (SCR)` | `Tiristor (SCR)` | `Тиристор (SCR)` | `Tiristore (SCR)` | `Tiristor (SCR)` | `Tyristor (SCR)` | `Tristör (SCR)` | `Тиристор (SCR)` |
+| `Diode` | `Dioda` | `Diode` | `Diode` | `Diodo` | `Діод` | `Diodo` | `Diodo` | `Dioda` | `Diyot` | `Диод` |
+| `Two diode` | `Dwie diody` | `Doppeldiode` | `2 Diodes` | `Diodo doble` | `Два діоди` | `2 Diodi` | `Diodo duplo` | `Dvě diody` | `Çift diyot` | `Два диода` |
+| `Inductor` | `Cewka` | `Spule` | `Inductance` | `Bobina` | `Котушка` | `Induttanza` | `Indutor` | `Cívka` | `Bobin` | `Катушка` |
+| `Resistance` | `Rezystor` | `Widerstand` | `Résistance` | `Resistencia` | `Резистор` | `Resistore` | `Resistor` | `Rezistor` | `Direnç` | `Резистор` |
+| `Two Resistance` | `Dwa rezystory` | `2 Widerstände` | `2 Résistances` | `2 Resistencias` | `Два резистори` | `2 Resistori` | `2 Resistores` | `Dva rezistory` | `İki direnç` | `Два резистора` |
+| `value:` | `Wart.:` | `Wert:` | `Val.:` | `Valor:` | `Знач.:` | `Val.:` | `Valor:` | `Hodn.:` | `Değer:` | `Знач.:` |
+| `L_value:` | `L_wart.:` | `L_Wert:` | `Val. L:` | `L_valor:` | `L_знач.:` | `Val. L:` | `L_valor:` | `L_hodn.:` | `L_değer:` | `L_знач.:` |
+| `R_value:` | `R_wart.:` | `R_Wert:` | `Val. R:` | `R_valor:` | `R_знач.:` | `Val. R:` | `R_valor:` | `R_hodn.:` | `R_değer:` | `R_знач.:` |
