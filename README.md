@@ -1,68 +1,40 @@
-# FNIRSI LCR-P1 — Polski Firmware (v1.2.0) + DIY LAB Boot Animation
+# FNIRSI LCR-P1 — Wielojęzyczny Firmware (v1.2.0: PL / DE / FR / ES / UK) + DIY LAB Boot Animation
 
-Spolszczony firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) w dwóch wariantach:
+Zmodyfikowany firmware dla testera elementów elektronicznych **FNIRSI LCR-P1** (bazujący na oficjalnym `APP_LCR-P1-EN_V1.2.0_261111.bin`) z **natywnymi znakami diakrytycznymi i pełną ukraińską cyrylicą** w rozszerzonej czcionce `6×12 px`.
 
-1. **`APP_LCR-P1-PL_V1.2.0_261111.bin`** — pełne spolszczenie interfejsu (bez polskich znaków diakrytycznych) ze standardowym ekranem startowym FNIRSI.
-2. **`APP_LCR-P1-PL_DIY_V1.2.0_261111.bin`** — pełne spolszczenie + **dwukolorowe logo `DIY LAB` (`96×18 px`, Neon Magenta + Cyan)**, ścieżki PCB oraz **płynna animacja startowa** z 20-segmentowym gradientowym paskiem postępu (~1,33 s).
+## Dostępne warianty firmware (`Firmware File/`)
+
+| Plik | Język | Ekran startowy | Rozmiar | SHA-256 |
+|---|---|---|---|---|
+| `APP_LCR-P1-EN_V1.2.0_261111.bin` | Angielski (oryginał) | FNIRSI (`--- V:1.2.0 ---`) | 59 324 B | `84efc69d3cf84687c3fcbd38972e70fff08b5520bcab25283a3c492099205024` |
+| `APP_LCR-P1-PL_V1.2.0_261111.bin` | **Polski** (`ą ć ę ł ń ó ś ź ż`) | FNIRSI (`-- PL V1.2.0 --`) | 59 324 B | `2ad1ae690ca57f6ec5a75fc6c83fbd7bc4ac5588d93f22bbebd86fa0a1f1678e` |
+| `APP_LCR-P1-PL_DIY_V1.2.0_261111.bin` | **Polski** (`ą ć ę ł ń ó ś ź ż`) | **DIY LAB** (dwukolorowa animacja ~1,33 s) | 59 324 B | `0e455aeb5d38cd1c57f95c49e539fe2d8198c21a4c1127e584ee6f4fe948bff3` |
+| `APP_LCR-P1-DE_V1.2.0_261111.bin` | **Niemiecki** (`ä ö ü ß`) | FNIRSI (`-- DE V1.2.0 --`) | 59 324 B | `37dca8160c8f51644c6a00cb7d425537052f0369f592bffdb8ad1c211807444f` |
+| `APP_LCR-P1-FR_V1.2.0_261111.bin` | **Francuski** (`é è ê à ç`) | FNIRSI (`-- FR V1.2.0 --`) | 59 324 B | `90726570210baee70931064d24e1e979cfca7fa7a1dcb35236d692f56249f73c` |
+| `APP_LCR-P1-ES_V1.2.0_261111.bin` | **Hiszpański** (`á é í ó ú ñ ¡`) | FNIRSI (`-- ES V1.2.0 --`) | 59 324 B | `f1fbed683c1f2a9ed6d806410da0a285e754b3842c3016c9ea957136327d0323` |
+| `APP_LCR-P1-UK_V1.2.0_261111.bin` | **Ukraiński** (pełna cyrylica) | FNIRSI (`-- UK V1.2.0 --`) | 59 324 B | `c603d0fea5b74a261abc5ccb3f0865a42bc1a8920379b827dae86d739100fd85` |
 
 ![Podgląd ekranu startowego DIY LAB (1:1 z emulatora Thumb-1)](boot_diy_preview.png)
 
-## Zawartość repozytorium
+## Najważniejsze cechy techniczne
 
-- `LCR-P1_Firmware_v1.2.0/LCR-P1 Firmware v1.2.0/Firmware File/`
-  - `APP_LCR-P1-EN_V1.2.0_261111.bin` — oryginalny firmware (EN, `59 324 B`)
-  - `APP_LCR-P1-PL_V1.2.0_261111.bin` — firmware PL ze standardowym logo (`59 324 B`)
-  - `APP_LCR-P1-PL_DIY_V1.2.0_261111.bin` — firmware PL + animacja startowa **DIY LAB** (`59 324 B`)
-- `LCR-P1 Upgrade Procedure/Upgrade Procedure/`
-  - `BootTool.exe` — oficjalne narzędzie do wgrywania firmware
-  - `Drivers/CH341SER.EXE` — sterownik USB-Serial CH340/CH341 *(instalator `.NET 6 Desktop Runtime` pominięty ze względu na rozmiar 57,7 MB — dostępny na stronie Microsoftu)*
-- `scripts/` — skrypty Pythona umożliwiające pełne odtworzenie i weryfikację plików `.bin` z oryginału:
-  - `patch_lcr_p1_pl.py` — generuje `APP_LCR-P1-PL_V1.2.0_261111.bin`
-  - `verify_lcr_p1_pl.py` — weryfikuje wszystkie wywołania `CenterX`, wskaźniki `ADR` i różnice bajtowe
-  - `build_diy_boot.py` — generuje `APP_LCR-P1-PL_DIY_V1.2.0_261111.bin`, uruchamia wbudowany emulator ARM Thumb-1 i zapisuje podgląd `boot_diy_preview.png`
-
-## Najważniejsze zmiany w tłumaczeniu (PL)
-
-- Spójne nazewnictwo elementów biernych: `Rezystor`, `Dwa rezystory`, `Kondensator`, `Cewka`, `Dioda`, `Dwie diody`, `Dioda` + `Zenera`.
-- Poprawna terminologia półprzewodników zgodna z polską literaturą techniczną:
-  - `Tranzystor(NPN)` / `Tranzystor(PNP)`
-  - `Tranzystor` + `Kanal P-(IGBT)` / `Kanal N-(IGBT)` *(usunięty błąd merytoryczny oryginału nazywający IGBT tranzystorem polowym)*
-  - `Tranz. polowy` + `Kanal N-(JFET)` / `Kanal P-(JFET)` *(poprawione literówki `jEFT`/`JEFT`)*
-  - `Tranz. polowy` + `Kanal P-(E-MOS)` / `Kanal N-(E-MOS)`
-  - `Triak`, `Tyrystor (SCR)`
-- Komunikaty i kalibracja: `Trwa pomiar...`, `Brak/Nieznany elem.` + `/Uszkodzony`, `Odwrotna` + `polaryz.!`, `Dekodowanie IR` (`Kod adresu`, `Kod rozkazu`), `Strona kalibracji` (`Prosze wyjac` / `Prosze wlozyc` + `zworke testowa`).
-- Ekran niskiej baterii: `Slaba bat.` + wyśrodkowane `Wylaczy za  s` z poprawioną pozycją `X` czerwonej cyfry odliczania.
-- Międzynarodowe oznaczenia parametrów (`hFE:`, `Ube:`, `Rds:`, `ESR:`, `Vf:`, `Vext:`, jednostki i piny) pozostawione bez zmian.
-- Wszystkie 35 wywołań `CenterX` zaktualizowane pod nowe długości napisów.
-
-## Szczegóły techniczne (DIY LAB Boot Animation)
-
-- Obraz aplikacji ładowany jest pod `0x08001800` (bootloader znajduje się osobno w `0x08000000–0x080017FF` i nie jest nadpisywany podczas aktualizacji).
-- Rozmiar pliku jest identyczny z oryginałem (`59 324 B`, koniec pod `0x0800FFBC` — obszar danych kalibracyjnych pod `0x0800FFD0` jest w 100% nienaruszony).
-- Miejsce na dwukolorową bitmapę `2× 48×18 px` oraz kod animacji Thumb-1 (`726 B`) uzyskano poprzez skompaktowanie nieużywanej chińskiej tabeli glifów pod `0x0DCC2` (zachowano jedyny używany znak `Ω` pod indeksem `0` i ustawiono limit pętli w `0x04540` na `1`).
+- **Rozszerzona czcionka `6×12 px` bez modyfikacji `LCD_ShowChar`:** jedyny używany glif z nieużywanej chińskiej tabeli (`Ω`, `\xc5\xb7`, 26 B) został przeniesiony na `0x0E28C` (wskaźnik `0x0460C` zaktualizowany na `0x0800FA8C`, licznik pętli `0x04540` = `1`). Dzięki temu obszar `0x0DCC2–0x0E28B` (`1 482 B`) leży bezpośrednio za oryginalną czcionką ASCII `0x20–0x7E` (`0x0D84E–0x0DCC1`) i obsługuje dodatkowe glify 1-bajtowe (`0x7F+`) natywnie w `LCD_ShowString` oraz `CenterX`.
+- **Pełne wyśrodkowanie:** wszystkie 35 wywołań `CenterX`, pozycje stałe IGBT oraz ekran niskiej baterii (z poprawną pozycją czerwonej cyfry odliczania) są dopasowane do długości napisów w każdym języku.
+- **Bezpieczeństwo flasha:** rozmiar każdego pliku to dokładnie `59 324 B` (koniec pod `0x0800FFBC`), więc dane kalibracyjne pod `0x0800FFD0` oraz bootloader (`0x08000000–0x080017FF`) pozostają w 100% nienaruszone.
+- **Weryfikacja:** `scripts/build_all_languages.py` po wygenerowaniu automatycznie weryfikuje każdy `.bin` (wszystkie 35 `CenterX`, wskaźnik `ADR` kalibracji, relokację `Ω`, tablicę wektorów, `.data` scatterload oraz emuluje 460 instrukcji Thumb-1 dla `PL_DIY`).
 
 ## Instrukcja wgrywania
 
 1. Wyłącz miernik, przytrzymaj przycisk **Zener (HV)** i jednocześnie naciśnij **TEST**, aby wejść w tryb aktualizacji (bootloader).
 2. Podłącz urządzenie do komputera kablem USB-C (z transmisją danych).
 3. Uruchom `LCR-P1 Upgrade Procedure/Upgrade Procedure/BootTool.exe`.
-4. Wybierz port COM oraz jeden z plików `.bin` (`APP_LCR-P1-PL_DIY_V1.2.0_261111.bin` lub `APP_LCR-P1-PL_V1.2.0_261111.bin`) i kliknij **Update**.
+4. Wybierz port COM oraz wybrany plik `.bin` i kliknij **Update**.
 5. W dowolnym momencie można bezpiecznie wrócić do oryginału, wgrywając `APP_LCR-P1-EN_V1.2.0_261111.bin`.
 
-## Samodzielne budowanie z oryginału
+## Samodzielne budowanie wszystkich języków
 
 Wymagany jedynie Python 3 (bez zewnętrznych zależności):
 
 ```bash
-python scripts/patch_lcr_p1_pl.py
-python scripts/verify_lcr_p1_pl.py
-python scripts/build_diy_boot.py
+python scripts/build_all_languages.py
 ```
-
-## Sumy kontrolne SHA-256
-
-| Plik | Rozmiar | SHA-256 |
-|---|---|---|
-| `APP_LCR-P1-EN_V1.2.0_261111.bin` | 59 324 B | `84efc69d3cf84687c3fcbd38972e70fff08b5520bcab25283a3c492099205024` |
-| `APP_LCR-P1-PL_V1.2.0_261111.bin` | 59 324 B | `d309f6411ea976573c80b4f182a24296d95e56e1cb4f8888ae3d34f00ec240cb` |
-| `APP_LCR-P1-PL_DIY_V1.2.0_261111.bin` | 59 324 B | `b4a77e15a3d2b4e76fc92122743d1d1f067998c619ad9945c6433a2b23fd1bc1` |
