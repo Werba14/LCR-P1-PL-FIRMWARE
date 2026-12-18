@@ -1,0 +1,10 @@
+# Large Microsoft .NET 6 Desktop Runtime installer (57.7 MB > GitHub 50 MB warning)
+# Download officially from Microsoft if needed for BootTool.exe:
+# https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+**/windowsdesktop-runtime-*.exe
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
